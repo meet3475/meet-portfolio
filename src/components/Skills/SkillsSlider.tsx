@@ -135,7 +135,7 @@ function SkillTrack({
 
 export default function SkillsSlider({ groups }: { groups: SkillCategory[] }) {
   return (
-    <div className="mt-14 space-y-10">
+    <div className="mt-12 space-y-10">
       {groups.map((group, gi) => (
         <div key={group.group}>
           <div className="flex items-center gap-4 mb-6">
