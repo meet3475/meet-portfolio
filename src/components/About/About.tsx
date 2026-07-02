@@ -1,11 +1,13 @@
 "use client";
 
 import { useRef, useState } from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import SectionHeading from "@/components/ui/SectionHeading";
 import AnimatedCounter from "@/components/ui/AnimatedCounter";
 import { profile, stats } from "@/data/portfolio";
 import { fadeUp, staggerContainer, viewportOnce } from "@/lib/motion";
+import profilePhoto from "../../../public/images/meet-profile.jpg";
 
 function TiltCard() {
   const ref = useRef<HTMLDivElement>(null);
@@ -35,7 +37,7 @@ function TiltCard() {
       transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
       className="relative [transform-style:preserve-3d]"
     >
-      <div className="glass rounded-3xl p-8 h-full flex flex-col justify-between min-h-[340px]">
+      <div className="glass rounded-3xl p-8 h-full flex flex-col gap-6">
         {/* Glow orb */}
         <div className="absolute top-4 right-4 w-28 h-28 rounded-full opacity-20 blur-2xl bg-primary" />
 
@@ -48,7 +50,21 @@ function TiltCard() {
           <p className="text-muted mt-1 text-sm">June 2025 — Present</p>
         </div>
 
-        <div className="relative z-10 mt-8 grid grid-cols-2 gap-y-4 font-mono text-xs">
+        {/* Profile photo */}
+        <div className="relative z-10 rounded-2xl overflow-hidden ring-1 ring-primary/25 aspect-[4/3] group">
+          <div className="absolute -inset-px rounded-2xl bg-gradient-to-br from-primary/40 via-secondary/30 to-accent/30 opacity-40 blur-[6px] -z-10" />
+          <Image
+            src={profilePhoto}
+            alt="Meet Dobariya"
+            fill
+            sizes="(min-width: 1024px) 380px, 90vw"
+            placeholder="blur"
+            className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#050816]/70 via-transparent to-transparent" />
+        </div>
+
+        <div className="relative z-10 grid grid-cols-2 gap-y-4 font-mono text-xs">
           <span className="text-muted">Based in</span>
           <span className="text-text text-right">Surat, India</span>
           <span className="text-muted">Focus</span>
