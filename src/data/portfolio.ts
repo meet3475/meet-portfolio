@@ -93,7 +93,7 @@ export type ExperienceItem = {
 
 export const experience: ExperienceItem[] = [
   {
-    period: "June 2025 — Present",
+    period: "June 2026 — Present",
     company: "AppWorld Infotech",
     role: "Frontend Developer",
     current: true,
@@ -104,7 +104,7 @@ export const experience: ExperienceItem[] = [
     tags: ["React.js", "Next.js", "TypeScript", "Tailwind"],
   },
   {
-    period: "May 2024 — May 2025",
+    period: "June 2025 — May 2026",
     company: "Bitfront Infotech",
     role: "Frontend Developer",
     points: [
@@ -115,7 +115,7 @@ export const experience: ExperienceItem[] = [
     tags: ["Next.js", "TypeScript", "Tailwind", "Shadcn", "Optimizely CMS", "Znode CMS"],
   },
   {
-    period: "Nov 2023 — May 2024",
+    period: "Nov 2024 — May 2025",
     company: "SridixTechnology",
     role: "Frontend Developer",
     points: [
